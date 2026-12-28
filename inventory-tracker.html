@@ -65,6 +65,10 @@ nav .back{color:var(--text-secondary);font-weight:500}
 footer{padding:32px 0;text-align:center;border-top:1px solid var(--border);color:var(--text-secondary);font-size:13px}
 footer a{color:var(--accent);text-decoration:none}
 @media(max-width:600px){.buy-buttons{flex-direction:column;align-items:stretch} .tabs-grid{grid-template-columns:1fr}}
+
+.product-video-section { margin: 32px 0; text-align: center; }
+.product-video-section video { max-width: 100%; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+.product-video-section .video-caption { font-size: 13px; color: var(--text-secondary); margin-top: 8px; }
 </style>
 <script type="application/ld+json">
 {
@@ -106,6 +110,14 @@ footer a{color:var(--accent);text-decoration:none}
       <a href="https://www.etsy.com/shop/SmartDigitalHQ" class="btn btn-primary" target="_blank" rel="noopener">Buy on Etsy — $17.99</a>
       <a href="https://elbachasoul.gumroad.com" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Gumroad</a>
     </div>
+  </div>
+
+  <div class="product-video-section">
+    <video controls muted loop playsinline preload="metadata">
+      <source src="videos/prod009_demo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p class="video-caption">Product demo — see all features in action</p>
   </div>
 
   <div class="section">

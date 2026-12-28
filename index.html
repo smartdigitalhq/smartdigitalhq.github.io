@@ -74,6 +74,11 @@ body { font-family: var(--font-body); color: var(--text); background: var(--bg);
 .product-image .zoom-hint { position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.6); color: #fff; font-size: 11px; padding: 4px 8px; border-radius: 6px; opacity: 0; transition: opacity 0.2s; pointer-events: none; }
 .product-image:hover .zoom-hint { opacity: 1; }
 
+.product-video { width: 100%; background: #000; border-top: 1px solid var(--border); }
+.product-video video { width: 100%; display: block; }
+.product-video .video-label { display: flex; align-items: center; gap: 6px; padding: 6px 12px; font-size: 12px; color: var(--text-secondary); background: var(--surface); border-top: 1px solid var(--border); }
+.product-video .video-label::before { content: "\25B6"; font-size: 10px; color: var(--accent); }
+
 .lightbox { display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,0.9); align-items: center; justify-content: center; cursor: zoom-out; padding: 20px; }
 .lightbox.active { display: flex; animation: fadeIn 0.2s ease; }
 .lightbox img { max-width: 95%; max-height: 95vh; object-fit: contain; border-radius: 8px; box-shadow: 0 8px 40px rgba(0,0,0,0.5); }
@@ -261,6 +266,12 @@ footer a { color: var(--accent); text-decoration: none; }
           <img src="images/prod001_mockup.jpg" alt="AI Marketing Prompt Pack - 80+ ChatGPT prompts for small business marketing" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
         </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/prod001_mockup.jpg" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod001_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
+        </div>
         <div class="product-header">
           <span class="product-label">MARKETING</span>
           <h3><a href="ai-marketing-prompts.html" style="color:inherit;text-decoration:none">AI Marketing Prompt Pack</a></h3>
@@ -286,6 +297,12 @@ footer a { color: var(--accent); text-decoration: none; }
         <div class="product-image" onclick="openLightbox(this.querySelector('img'))">
           <img src="images/prod002_mockup.jpg" alt="Small Business Finance Tracker - All-in-one bookkeeping spreadsheet for Excel and Google Sheets" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
+        </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/prod002_mockup.jpg" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod002_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
         </div>
         <div class="product-header">
           <span class="product-label">FINANCE</span>
@@ -313,6 +330,12 @@ footer a { color: var(--accent); text-decoration: none; }
           <img src="images/prod003_mockup.png" alt="Social Media Content Planner and Calendar 2027 - Plan content across 7 platforms" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
         </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/prod003_mockup.png" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod003_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
+        </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(233,30,99,0.15);color:#E91E63">SOCIAL MEDIA</span>
           <h3><a href="social-media-planner.html" style="color:inherit;text-decoration:none">Social Media Content Planner 2027</a></h3>
@@ -337,6 +360,12 @@ footer a { color: var(--accent); text-decoration: none; }
         <div class="product-image" onclick="openLightbox(this.querySelector('img'))">
           <img src="images/prod004_mockup.png" alt="Small Business Client CRM and Project Tracker - Manage clients, projects, pipeline" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
+        </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/prod004_mockup.png" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod004_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
         </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(103,58,183,0.15);color:#673AB7">CRM</span>
@@ -363,6 +392,12 @@ footer a { color: var(--accent); text-decoration: none; }
           <img src="images/prod005_mockup.svg" alt="Etsy Seller Profit Dashboard - Track fees, calculate real profit per item" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
         </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod005_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
+        </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(0,120,255,0.15);color:#0078FF">ETSY TOOLS</span>
           <h3><a href="etsy-seller-dashboard.html" style="color:inherit;text-decoration:none">Etsy Seller Profit Dashboard</a></h3>
@@ -387,6 +422,12 @@ footer a { color: var(--accent); text-decoration: none; }
         <div class="product-image" onclick="openLightbox(this.querySelector('img'))">
           <img src="images/prod006_mockup.svg" alt="Debt Payoff Calculator - Snowball vs Avalanche comparison with 605 formulas" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
+        </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod006_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
         </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(0,184,148,0.15);color:#00B894">PERSONAL FINANCE</span>
@@ -413,6 +454,12 @@ footer a { color: var(--accent); text-decoration: none; }
           <img src="images/prod007_mockup.svg" alt="Freelance Income and Tax Dashboard - Track finances with real IRS formulas" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
         </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod007_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
+        </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(255,107,53,0.15);color:#FF6B35">FREELANCE</span>
           <h3><a href="freelance-tax-dashboard.html" style="color:inherit;text-decoration:none">Freelance Income & Tax Dashboard</a></h3>
@@ -437,6 +484,12 @@ footer a { color: var(--accent); text-decoration: none; }
         <div class="product-image" onclick="openLightbox(this.querySelector('img'))">
           <img src="images/prod008_mockup.jpg" alt="Rental Property Investment Tracker - ROI, cash flow, expense tracking" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
+        </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/prod008_mockup.jpg" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod008_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
         </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(26,35,126,0.15);color:#1A237E">REAL ESTATE</span>
@@ -463,6 +516,12 @@ footer a { color: var(--accent); text-decoration: none; }
           <img src="images/prod009_mockup.jpg" alt="Small Business Inventory Tracker - Stock levels, suppliers, reorder alerts" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
         </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/prod009_mockup.jpg" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod009_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
+        </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(27,94,32,0.15);color:#1B5E20">INVENTORY</span>
           <h3><a href="inventory-tracker.html" style="color:inherit;text-decoration:none">Small Business Inventory Tracker</a></h3>
@@ -488,6 +547,12 @@ footer a { color: var(--accent); text-decoration: none; }
           <img src="images/prod010_mockup.jpg" alt="Employee Shift Scheduler and Payroll Calculator - Schedule shifts, track overtime" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
         </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/prod010_mockup.jpg" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/prod010_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
+        </div>
         <div class="product-header">
           <span class="product-label" style="background:rgba(183,28,28,0.15);color:#B71C1C">HR &amp; PAYROLL</span>
           <h3><a href="employee-payroll.html" style="color:inherit;text-decoration:none">Employee Shift Scheduler &amp; Payroll</a></h3>
@@ -512,6 +577,12 @@ footer a { color: var(--accent); text-decoration: none; }
         <div class="product-image" onclick="openLightbox(this.querySelector('img'))">
           <img src="images/bundle_mockup.jpg" alt="Small Business Digital Toolkit Bundle - 10 tools, save 57%" loading="lazy" width="1200" height="900">
           <span class="zoom-hint">Click to zoom</span>
+        </div>
+        <div class="product-video">
+          <video muted loop playsinline preload="metadata" poster="images/bundle_mockup.jpg" onmouseenter="this.play()" onmouseleave="this.pause();this.currentTime=0">
+            <source src="videos/bundle_demo.mp4" type="video/mp4">
+          </video>
+          <div class="video-label">Hover to preview demo</div>
         </div>
         <div class="product-header">
           <span class="product-label">BEST VALUE</span>
