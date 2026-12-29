@@ -1,0 +1,26 @@
+# SmartDigitalHQ
+
+> Ready-to-use Google Sheets and Excel spreadsheet templates for small businesses, freelancers, and solopreneurs. Instant download, lifetime access.
+
+## Products
+
+- [AI Marketing Prompt Pack](https://smartdigitalhq.github.io/ai-marketing-prompts.html): 80+ tested ChatGPT and Claude prompts for small business marketing. $24.99
+- [Small Business Finance Tracker](https://smartdigitalhq.github.io/finance-tracker.html): All-in-one bookkeeping spreadsheet with 8 tabs and auto-calculating formulas. $14.99
+- [Social Media Content Planner 2027](https://smartdigitalhq.github.io/social-media-planner.html): Plan, schedule and track content across 7 platforms. $12.99
+- [Client CRM & Project Tracker](https://smartdigitalhq.github.io/client-crm.html): Manage clients, projects, invoices and sales pipeline. $14.99
+- [Etsy Seller Profit Dashboard](https://smartdigitalhq.github.io/etsy-seller-dashboard.html): Track real Etsy profits after all fees with 1,076 formulas. $17.99
+- [Debt Payoff Calculator](https://smartdigitalhq.github.io/debt-payoff-calculator.html): Compare Snowball vs Avalanche methods with 605 formulas. $19.99
+- [Freelance Income & Tax Dashboard](https://smartdigitalhq.github.io/freelance-tax-dashboard.html): Track income, expenses, invoices, and quarterly estimated taxes. $19.99
+- [Rental Property Investment Tracker](https://smartdigitalhq.github.io/rental-property-tracker.html): Track income, expenses, ROI across rental properties. $19.99
+- [Small Business Inventory Tracker](https://smartdigitalhq.github.io/inventory-tracker.html): Track products, stock levels, suppliers, and sales. $17.99
+- [Employee Shift Scheduler & Payroll](https://smartdigitalhq.github.io/employee-payroll.html): Schedule shifts, track hours, calculate payroll. $19.99
+- [Digital Toolkit Bundle (10-in-1)](https://smartdigitalhq.github.io/bundle.html): All 10 products together. Save 57%. $79.99
+
+## Where to Buy
+
+- Etsy: https://www.etsy.com/shop/SmartDigitalHQ
+- Gumroad: https://elbachasoul.gumroad.com
+
+## About
+
+SmartDigitalHQ builds interactive spreadsheet systems that solve real business problems. Every template works in Google Sheets and Excel with no add-ons or subscriptions required.
