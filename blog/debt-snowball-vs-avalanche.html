@@ -425,9 +425,31 @@ footer a:hover { color: var(--accent); }
 </article>
 </div>
 
+<section style="background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);padding:40px 0;text-align:center;color:#fff">
+  <div class="container" style="max-width:560px">
+    <h3 style="font-size:20px;margin-bottom:8px">Free tools & tips for your business</h3>
+    <p style="color:rgba(255,255,255,.85);margin-bottom:16px;font-size:14px">New spreadsheet tools, money tips, and exclusive discounts. No spam.</p>
+    <form id="email-form" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+      <input type="email" id="email-input" placeholder="you@example.com" required style="padding:10px 14px;border:none;border-radius:8px;font-size:14px;width:240px;color:#1a1a2e">
+      <button type="submit" style="padding:10px 20px;border:none;border-radius:8px;background:#1a1a2e;color:#fff;font-weight:600;font-size:14px;cursor:pointer">Subscribe</button>
+    </form>
+    <p id="email-thanks" style="display:none;margin-top:12px;font-weight:600">Thanks! Check your inbox.</p>
+  </div>
+</section>
+<script>
+document.getElementById('email-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var email=document.getElementById('email-input').value;
+  localStorage.setItem('sdq_emails',(localStorage.getItem('sdq_emails')||'')+email+',');
+  document.getElementById('email-form').style.display='none';
+  document.getElementById('email-thanks').style.display='block';
+  if(typeof gtag==='function')gtag('event','newsletter_signup',{event_category:'engagement'});
+});
+</script>
+
 <footer>
   <div class="container">
-    <p>&copy; 2026 SmartDigitalHQ. Ready-to-use digital tools for small businesses.</p>
+    <p>&copy; 2027 SmartDigitalHQ. Ready-to-use digital tools for small businesses.</p>
     <p style="margin-top: 8px;">
       <a href="/">Home</a> &middot;
       <a href="/blog/">Blog</a> &middot;
