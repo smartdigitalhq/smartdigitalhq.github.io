@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="_pgvWWnPm1fer9_kq5yrwdEYykM0p75Z2vaag771QLw">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXHJRY0BFR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FXHJRY0BFR');</script>
+
+<title>Car Maintenance Log Spreadsheet — Multi-Vehicle Tracker with Fuel Economy &amp; Service Reminders | SmartDigitalHQ</title>
+<meta name="description" content="Car maintenance log for up to 4 vehicles: service history, fuel economy tracker, service reminders, insurance tracking, tire log, cost per mile dashboard. Google Sheets + Excel. $9.99.">
+<meta name="keywords" content="car maintenance log spreadsheet, vehicle maintenance tracker google sheets, car service log excel, fuel economy tracker, car maintenance schedule template, vehicle cost tracker, auto maintenance spreadsheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartdigitalhq.github.io/"},{"@type":"ListItem","position":2,"name":"Car Maintenance Log","item":"https://smartdigitalhq.github.io/car-maintenance-log.html"}]}</script>
+<link rel="canonical" href="https://smartdigitalhq.github.io/car-maintenance-log.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<meta property="og:title" content="Car Maintenance Log — Multi-Vehicle Tracker with Service Reminders | SmartDigitalHQ">
+<meta property="og:description" content="Car maintenance log: 4 vehicles, fuel economy, service reminders, insurance, tire log. Google Sheets + Excel. $9.99.">
+<meta property="og:type" content="product">
+<meta property="og:url" content="https://smartdigitalhq.github.io/car-maintenance-log.html">
+<meta property="og:image" content="https://smartdigitalhq.github.io/images/prod018_mockup.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Car Maintenance Log — Multi-Vehicle Tracker | SmartDigitalHQ">
+<meta name="twitter:description" content="Car maintenance log for 4 vehicles with fuel tracker, service reminders, cost dashboard. $9.99.">
+<meta name="twitter:image" content="https://smartdigitalhq.github.io/images/prod018_mockup.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#FAFAF8; --surface:#FFFFFF; --text:#1A1A2E; --text-secondary:#555566; --accent:#00B894; --accent-dark:#009975; --border:#E8E8E8; --font-display:'Space Grotesk',sans-serif; --font-body:'DM Sans',sans-serif; color-scheme:light; }
+@media(prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --bg:#0D1117; --surface:#161B22; --text:#E6EDF3; --text-secondary:#8B949E; --accent:#00D4AA; --accent-dark:#00B894; --border:#30363D; color-scheme:dark; } }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6}
+.container{max-width:760px;margin:0 auto;padding:0 20px}
+nav{padding:16px 0;border-bottom:1px solid var(--border)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+nav a{color:var(--accent);text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:14px}
+nav .back{color:var(--text-secondary);font-weight:500}
+.product-hero{padding:60px 0 40px;text-align:center}
+.product-hero .label{display:inline-block;padding:4px 14px;border-radius:100px;font-size:12px;font-weight:700;letter-spacing:0.05em;background:rgba(0,184,148,0.15);color:#00B894;margin-bottom:16px}
+.product-hero h1{font-family:var(--font-display);font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.2;margin-bottom:16px}
+.product-hero .subtitle{font-size:18px;color:var(--text-secondary);max-width:540px;margin:0 auto 24px}
+.product-hero .price-row{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px}
+.product-hero .price{font-family:var(--font-display);font-size:42px;font-weight:700;color:var(--accent)}
+.product-hero .price .currency{font-size:22px;vertical-align:super}
+.buy-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:14px 28px;border-radius:10px;font-family:var(--font-body);font-size:15px;font-weight:600;text-decoration:none;transition:opacity 0.2s}
+.btn:hover{opacity:0.85}
+.btn-primary{background:var(--accent);color:white}
+.btn-secondary{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.section{padding:48px 0;border-top:1px solid var(--border)}
+.section h2{font-family:var(--font-display);font-size:24px;margin-bottom:20px}
+.section p,.section li{color:var(--text-secondary);margin-bottom:12px;line-height:1.7}
+.section ul{list-style:none;padding:0}
+.section li{padding:8px 0;display:flex;align-items:flex-start;gap:8px}
+.section li::before{content:"\2713";color:var(--accent);font-weight:700;flex-shrink:0}
+.tabs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.tab-item{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.tab-item strong{display:block;font-family:var(--font-display);margin-bottom:4px}
+.tab-item span{font-size:13px;color:var(--text-secondary)}
+.guarantee-box{background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:32px;text-align:center;margin:40px 0}
+.guarantee-box h3{font-family:var(--font-display);font-size:20px;margin-bottom:8px;color:var(--accent)}
+.guarantee-box p{font-size:14px;color:var(--text-secondary);max-width:480px;margin:0 auto}
+.cta-bottom{text-align:center;padding:48px 0}
+.cta-bottom h2{font-family:var(--font-display);font-size:24px;margin-bottom:16px}
+.cta-bottom p{color:var(--text-secondary);margin-bottom:24px}
+footer{padding:32px 0;text-align:center;border-top:1px solid var(--border);color:var(--text-secondary);font-size:13px}
+footer a{color:var(--accent);text-decoration:none}
+@media(max-width:600px){.buy-buttons{flex-direction:column;align-items:stretch} .tabs-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Car Maintenance Log — Multi-Vehicle Tracker with Service Reminders",
+  "description": "Car maintenance log for up to 4 vehicles: service history, fuel economy tracker, service reminders, insurance tracking, tire log, and cost per mile dashboard. Works in Google Sheets and Excel.",
+  "image": "https://smartdigitalhq.github.io/images/prod018_mockup.jpg",
+  "brand": {"@type": "Brand", "name": "SmartDigitalHQ"},
+  "offers": {
+    "@type": "Offer",
+    "price": "9.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://elbachasoul.gumroad.com/l/car-maintenance-log"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How many vehicles can I track?", "acceptedAnswer": {"@type": "Answer", "text": "The spreadsheet includes 4 separate vehicle tabs, each with its own service log (100 entries), vehicle info, running cost total, and cost per mile calculation. Perfect for families with multiple cars."}},
+    {"@type": "Question", "name": "How do the service reminders work?", "acceptedAnswer": {"@type": "Answer", "text": "The Service Schedule sheet lists standard maintenance intervals (oil change every 5,000 miles, brakes every 25,000, etc.). Enter when each service was last done and at what mileage, and the sheet calculates when the next service is due. Color-coded: green (OK), yellow (due soon), red (overdue)."}},
+    {"@type": "Question", "name": "Does it calculate fuel economy?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Fuel Tracker sheet records each fill-up with odometer reading, gallons, and cost. It automatically calculates miles per gallon (MPG) for each fill-up and running averages per vehicle."}},
+    {"@type": "Question", "name": "Does it work in Google Sheets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All formulas use standard Excel functions compatible with both Google Sheets and Microsoft Excel."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="/">S SmartDigitalHQ</a>
+    <a href="/" class="back">&larr; All Products</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <div class="product-hero">
+    <span class="label">AUTO &amp; VEHICLES</span>
+    <h1>Car Maintenance Log — Multi-Vehicle Tracker with Service Reminders</h1>
+    <p class="subtitle">Track service history, fuel economy, and costs for up to 4 vehicles. Never miss an oil change or overpay for repairs again.</p>
+    <div class="price-row">
+      <div class="price"><span class="currency">$</span>9<sup>.99</sup></div>
+    </div>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/car-maintenance-log" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $9.99</a>
+      <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy — $9.99</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>What You Get</h2>
+    <ul>
+      <li>10 sheets for complete vehicle management</li>
+      <li>4 individual vehicle tabs — each with 100-entry service log</li>
+      <li>Vehicle info: make, model, year, VIN, license plate, purchase price</li>
+      <li>Running cost total and cost per mile calculated automatically</li>
+      <li>Fuel Tracker with MPG auto-calculation per fill-up</li>
+      <li>Service Schedule with color-coded reminders: OK, Due Soon, Overdue</li>
+      <li>Insurance and registration tracker with renewal date alerts</li>
+      <li>Tire log: brand, size, install date, tread depth checks, rotations</li>
+      <li>Cost Dashboard: spending by category, budget vs actual, per-vehicle totals</li>
+      <li>Works in both Google Sheets and Microsoft Excel</li>
+      <li>Instant download — start tracking today</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>10 Sheets Inside</h2>
+    <p>Each sheet handles a different part of vehicle management:</p>
+    <div class="tabs-grid">
+      <div class="tab-item"><strong>Instructions</strong><span>Setup guide and customization tips</span></div>
+      <div class="tab-item"><strong>Vehicle 1-4</strong><span>Vehicle info, 100-entry service log, running costs</span></div>
+      <div class="tab-item"><strong>Fuel Tracker</strong><span>200 entries, MPG per fill-up, cost per mile</span></div>
+      <div class="tab-item"><strong>Service Schedule</strong><span>Standard intervals, last done, next due, color alerts</span></div>
+      <div class="tab-item"><strong>Insurance &amp; Registration</strong><span>Policy details, premiums, renewal dates</span></div>
+      <div class="tab-item"><strong>Tire Log</strong><span>Brand, position, tread depth, rotation history</span></div>
+      <div class="tab-item"><strong>Cost Dashboard</strong><span>Total by vehicle, by category, budget vs actual</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Who This Is For</h2>
+    <ul>
+      <li>Car owners who want to stay on top of maintenance without guessing</li>
+      <li>Families managing 2-4 vehicles with different service schedules</li>
+      <li>Used car buyers who want to document every service from day one</li>
+      <li>Rideshare and delivery drivers tracking vehicle costs for tax deductions</li>
+      <li>Anyone who has ever forgotten an oil change and paid for engine damage</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Why Tracking Maintenance Saves Real Money</h2>
+    <p>A skipped oil change costs $40 to do on time and $4,000 when the engine seizes. A missed brake pad replacement turns into a $800 rotor job. Most car owners do not track maintenance because paper logs get lost and memory is unreliable.</p>
+    <p>The Service Schedule sheet changes this. It lists every standard maintenance item — oil changes, tire rotations, brake pads, air filters, transmission fluid, coolant, belts, battery — with recommended mileage intervals. Enter your last service date and mileage, and the spreadsheet calculates when you need each service next. Green means OK. Yellow means due within 1,000 miles. Red means overdue.</p>
+    <p>The Fuel Tracker goes beyond just recording fill-ups. It calculates your MPG for every trip, so you notice when fuel economy drops — often the first sign of a maintenance issue. A sudden drop from 28 MPG to 22 MPG usually means something needs attention before it becomes expensive.</p>
+  </div>
+
+  <div class="section">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>How many vehicles can I track?</strong><br>The spreadsheet includes 4 separate vehicle tabs, each with its own service log (100 entries), vehicle info, running cost total, and cost per mile calculation.</p>
+    <p><strong>How do the service reminders work?</strong><br>The Service Schedule sheet lists standard maintenance intervals. Enter when each service was last done and at what mileage. The sheet calculates when the next service is due, color-coded green (OK), yellow (due soon), or red (overdue).</p>
+    <p><strong>Does it calculate fuel economy?</strong><br>Yes. The Fuel Tracker records each fill-up with odometer reading, gallons, and cost. It automatically calculates miles per gallon (MPG) for each fill-up and running averages.</p>
+    <p><strong>Does it work in Google Sheets?</strong><br>Yes. All formulas use standard Excel functions compatible with both Google Sheets and Microsoft Excel.</p>
+  </div>
+
+  <div class="guarantee-box">
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Not satisfied? Get a full refund within 30 days — no questions asked.</p>
+  </div>
+
+  <div class="cta-bottom">
+    <h2>Stop Guessing When Your Car Needs Service</h2>
+    <p>Get the Car Maintenance Log now — or save with the <a href="bundle.html">Digital Toolkit Bundle</a>.</p>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/car-maintenance-log" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $9.99</a>
+      <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy — $9.99</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 SmartDigitalHQ. Ready-to-use digital tools for small businesses.</p>
+    <p style="margin-top:8px">
+      <a href="/">Home</a> &middot;
+      <a href="ai-marketing-prompts.html">AI Prompts</a> &middot;
+      <a href="finance-tracker.html">Finance Tracker</a> &middot;
+      <a href="social-media-planner.html">Social Media</a> &middot;
+      <a href="client-crm.html">Client CRM</a> &middot;
+      <a href="etsy-seller-dashboard.html">Etsy Dashboard</a> &middot;
+      <a href="debt-payoff-calculator.html">Debt Calculator</a> &middot;
+      <a href="freelance-tax-dashboard.html">Freelance Tax</a> &middot;
+      <a href="rental-property-tracker.html">Property Tracker</a> &middot;
+      <a href="inventory-tracker.html">Inventory</a> &middot;
+      <a href="employee-payroll.html">Payroll</a> &middot;
+      <a href="adhd-productivity-system.html">ADHD Planner</a> &middot;
+      <a href="pet-care-tracker.html">Pet Care</a> &middot;
+      <a href="wedding-budget-tracker.html">Wedding</a> &middot;
+      <a href="home-maintenance-tracker.html">Home Care</a> &middot;
+      <a href="meal-planner.html">Meal Planner</a> &middot;
+      <a href="teacher-grade-book.html">Grade Book</a> &middot;
+      <a href="garden-planner.html">Garden</a> &middot;
+      <a href="car-maintenance-log.html">Car Log</a> &middot;
+      <a href="bundle.html">Bundle</a> &middot;
+      <a href="about.html">About</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="_pgvWWnPm1fer9_kq5yrwdEYykM0p75Z2vaag771QLw">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXHJRY0BFR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FXHJRY0BFR');</script>
+
+<title>Garden Planner Spreadsheet — Companion Planting, Harvest Tracker &amp; Budget | SmartDigitalHQ</title>
+<meta name="description" content="Garden planner spreadsheet with companion planting matrix, planting calendar, harvest tracker, budget tracker, pest log, and ROI calculator. Google Sheets + Excel. $12.99.">
+<meta name="keywords" content="garden planner spreadsheet, vegetable garden planner google sheets, companion planting chart, garden budget tracker, harvest tracker, seed inventory spreadsheet, garden planner template excel">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartdigitalhq.github.io/"},{"@type":"ListItem","position":2,"name":"Garden Planner","item":"https://smartdigitalhq.github.io/garden-planner.html"}]}</script>
+<link rel="canonical" href="https://smartdigitalhq.github.io/garden-planner.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<meta property="og:title" content="Garden Planner — Companion Planting, Harvest Tracker &amp; Budget | SmartDigitalHQ">
+<meta property="og:description" content="Garden planner: companion planting matrix, planting calendar, harvest log, budget, pest tracker. Google Sheets + Excel. $12.99.">
+<meta property="og:type" content="product">
+<meta property="og:url" content="https://smartdigitalhq.github.io/garden-planner.html">
+<meta property="og:image" content="https://smartdigitalhq.github.io/images/prod017_mockup.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Garden Planner — Companion Planting &amp; Harvest Tracker | SmartDigitalHQ">
+<meta name="twitter:description" content="Garden planner with companion planting, harvest tracker, budget, pest log. $12.99.">
+<meta name="twitter:image" content="https://smartdigitalhq.github.io/images/prod017_mockup.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#FAFAF8; --surface:#FFFFFF; --text:#1A1A2E; --text-secondary:#555566; --accent:#00B894; --accent-dark:#009975; --border:#E8E8E8; --font-display:'Space Grotesk',sans-serif; --font-body:'DM Sans',sans-serif; color-scheme:light; }
+@media(prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --bg:#0D1117; --surface:#161B22; --text:#E6EDF3; --text-secondary:#8B949E; --accent:#00D4AA; --accent-dark:#00B894; --border:#30363D; color-scheme:dark; } }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6}
+.container{max-width:760px;margin:0 auto;padding:0 20px}
+nav{padding:16px 0;border-bottom:1px solid var(--border)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+nav a{color:var(--accent);text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:14px}
+nav .back{color:var(--text-secondary);font-weight:500}
+.product-hero{padding:60px 0 40px;text-align:center}
+.product-hero .label{display:inline-block;padding:4px 14px;border-radius:100px;font-size:12px;font-weight:700;letter-spacing:0.05em;background:rgba(0,184,148,0.15);color:#00B894;margin-bottom:16px}
+.product-hero h1{font-family:var(--font-display);font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.2;margin-bottom:16px}
+.product-hero .subtitle{font-size:18px;color:var(--text-secondary);max-width:540px;margin:0 auto 24px}
+.product-hero .price-row{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px}
+.product-hero .price{font-family:var(--font-display);font-size:42px;font-weight:700;color:var(--accent)}
+.product-hero .price .currency{font-size:22px;vertical-align:super}
+.buy-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:14px 28px;border-radius:10px;font-family:var(--font-body);font-size:15px;font-weight:600;text-decoration:none;transition:opacity 0.2s}
+.btn:hover{opacity:0.85}
+.btn-primary{background:var(--accent);color:white}
+.btn-secondary{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.section{padding:48px 0;border-top:1px solid var(--border)}
+.section h2{font-family:var(--font-display);font-size:24px;margin-bottom:20px}
+.section p,.section li{color:var(--text-secondary);margin-bottom:12px;line-height:1.7}
+.section ul{list-style:none;padding:0}
+.section li{padding:8px 0;display:flex;align-items:flex-start;gap:8px}
+.section li::before{content:"\2713";color:var(--accent);font-weight:700;flex-shrink:0}
+.tabs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.tab-item{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.tab-item strong{display:block;font-family:var(--font-display);margin-bottom:4px}
+.tab-item span{font-size:13px;color:var(--text-secondary)}
+.guarantee-box{background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:32px;text-align:center;margin:40px 0}
+.guarantee-box h3{font-family:var(--font-display);font-size:20px;margin-bottom:8px;color:var(--accent)}
+.guarantee-box p{font-size:14px;color:var(--text-secondary);max-width:480px;margin:0 auto}
+.cta-bottom{text-align:center;padding:48px 0}
+.cta-bottom h2{font-family:var(--font-display);font-size:24px;margin-bottom:16px}
+.cta-bottom p{color:var(--text-secondary);margin-bottom:24px}
+footer{padding:32px 0;text-align:center;border-top:1px solid var(--border);color:var(--text-secondary);font-size:13px}
+footer a{color:var(--accent);text-decoration:none}
+@media(max-width:600px){.buy-buttons{flex-direction:column;align-items:stretch} .tabs-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Garden Planner Spreadsheet — Companion Planting & Harvest Tracker",
+  "description": "Garden planner with companion planting matrix, 12-month planting calendar, harvest tracker, budget tracker, pest log, and ROI calculator. Works in Google Sheets and Excel.",
+  "image": "https://smartdigitalhq.github.io/images/prod017_mockup.jpg",
+  "brand": {"@type": "Brand", "name": "SmartDigitalHQ"},
+  "offers": {
+    "@type": "Offer",
+    "price": "12.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://elbachasoul.gumroad.com/l/garden-planner"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What vegetables are in the companion planting chart?", "acceptedAnswer": {"@type": "Answer", "text": "The companion planting matrix covers 32 common vegetables including tomatoes, peppers, beans, squash, cucumbers, carrots, lettuce, onions, garlic, corn, and more. Each combination is marked as beneficial, harmful, or neutral so you know exactly what to plant next to what."}},
+    {"@type": "Question", "name": "How does the ROI calculator work?", "acceptedAnswer": {"@type": "Answer", "text": "Log each harvest with the quantity and estimated grocery store value. The ROI Dashboard compares your total garden investment (seeds, soil, tools, water) against total harvest value to show your actual savings and return on investment."}},
+    {"@type": "Question", "name": "Can I track multiple garden beds?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Garden Beds sheet supports up to 8 separate beds or zones. Track what is planted where, bed dimensions, sun exposure, soil type, and planting dates for each zone."}},
+    {"@type": "Question", "name": "Does it work in Google Sheets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All formulas use standard Excel functions compatible with both Google Sheets and Microsoft Excel."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="/">S SmartDigitalHQ</a>
+    <a href="/" class="back">&larr; All Products</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <div class="product-hero">
+    <span class="label">HOME &amp; GARDEN</span>
+    <h1>Garden Planner Spreadsheet — Companion Planting &amp; Harvest Tracker</h1>
+    <p class="subtitle">Plan your garden, track harvests, and see exactly how much money your garden saves you. All in one spreadsheet.</p>
+    <div class="price-row">
+      <div class="price"><span class="currency">$</span>12<sup>.99</sup></div>
+    </div>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/garden-planner" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $12.99</a>
+      <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy — $12.99</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>What You Get</h2>
+    <ul>
+      <li>9 sheets covering every aspect of garden planning and tracking</li>
+      <li>Companion planting matrix for 32 vegetables — know what grows well together</li>
+      <li>12-month planting calendar with indoor start, transplant, and harvest windows</li>
+      <li>Seed inventory with germination rates, expiry dates, and costs</li>
+      <li>8 garden bed zones with dimensions, sun exposure, and soil tracking</li>
+      <li>Harvest log with quantity and estimated grocery store value</li>
+      <li>Budget tracker with 10 categories: seeds, soil, tools, fertilizer, and more</li>
+      <li>Pest and disease log with treatments and outcomes</li>
+      <li>ROI Dashboard — see your actual savings versus store-bought produce</li>
+      <li>Works in both Google Sheets and Microsoft Excel</li>
+      <li>Instant download — start planning today</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>9 Sheets Inside</h2>
+    <p>Each sheet covers a different part of your garden:</p>
+    <div class="tabs-grid">
+      <div class="tab-item"><strong>Instructions</strong><span>Setup guide and customization tips</span></div>
+      <div class="tab-item"><strong>Planting Calendar</strong><span>25 vegetables, 12-month grid, color-coded stages</span></div>
+      <div class="tab-item"><strong>Seed Inventory</strong><span>Variety, quantity, germination rate, cost, expiry</span></div>
+      <div class="tab-item"><strong>Garden Beds</strong><span>8 zones with dimensions, sun, soil, planting map</span></div>
+      <div class="tab-item"><strong>Companion Planting</strong><span>32-plant matrix: good, bad, neutral combinations</span></div>
+      <div class="tab-item"><strong>Harvest Log</strong><span>Date, plant, quantity, estimated value</span></div>
+      <div class="tab-item"><strong>Budget Tracker</strong><span>10 categories, planned vs actual, running totals</span></div>
+      <div class="tab-item"><strong>Pest &amp; Disease Log</strong><span>Plant, pest, treatment, severity, outcome</span></div>
+      <div class="tab-item"><strong>ROI Dashboard</strong><span>Total investment, harvest value, savings, ROI %</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Who This Is For</h2>
+    <ul>
+      <li>Home gardeners who want to track what works and what does not</li>
+      <li>First-time vegetable growers who need a clear planting schedule</li>
+      <li>Budget-conscious families who want to know their garden's actual savings</li>
+      <li>Community garden members tracking their plot's productivity</li>
+      <li>Experienced gardeners who want to optimize yield and reduce waste</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Why a Garden Planner Changes Everything</h2>
+    <p>Most gardeners plant by intuition and hope for the best. The result: tomatoes next to fennel (they stunt each other), zucchini that takes over the entire bed, and no idea whether the garden actually saved money or cost more than the grocery store.</p>
+    <p>The companion planting matrix removes the guesswork. Check any two plants and instantly see whether they help each other, harm each other, or have no effect. Plant basil next to tomatoes (they thrive together). Keep beans away from onions (they inhibit growth).</p>
+    <p>The ROI Dashboard is what most planners miss entirely. Log your harvests with estimated store prices, and the spreadsheet calculates your actual savings. Many home gardeners discover their garden returns 3-5x their investment in seeds and soil.</p>
+  </div>
+
+  <div class="section">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>What vegetables are in the companion planting chart?</strong><br>The matrix covers 32 common vegetables including tomatoes, peppers, beans, squash, cucumbers, carrots, lettuce, onions, garlic, corn, and more. Each combination is marked as beneficial, harmful, or neutral.</p>
+    <p><strong>How does the ROI calculator work?</strong><br>Log each harvest with the quantity and estimated grocery store value. The dashboard compares your total garden investment against total harvest value to show your actual savings.</p>
+    <p><strong>Can I track multiple garden beds?</strong><br>Yes. The Garden Beds sheet supports up to 8 separate beds or zones with dimensions, sun exposure, soil type, and planting details.</p>
+    <p><strong>Does it work in Google Sheets?</strong><br>Yes. All formulas use standard Excel functions compatible with both Google Sheets and Microsoft Excel.</p>
+  </div>
+
+  <div class="guarantee-box">
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Not satisfied? Get a full refund within 30 days — no questions asked.</p>
+  </div>
+
+  <div class="cta-bottom">
+    <h2>Grow Smarter, Not Harder</h2>
+    <p>Get the Garden Planner now — or save with the <a href="bundle.html">Digital Toolkit Bundle</a>.</p>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/garden-planner" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $12.99</a>
+      <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy — $12.99</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 SmartDigitalHQ. Ready-to-use digital tools for small businesses.</p>
+    <p style="margin-top:8px">
+      <a href="/">Home</a> &middot;
+      <a href="ai-marketing-prompts.html">AI Prompts</a> &middot;
+      <a href="finance-tracker.html">Finance Tracker</a> &middot;
+      <a href="social-media-planner.html">Social Media</a> &middot;
+      <a href="client-crm.html">Client CRM</a> &middot;
+      <a href="etsy-seller-dashboard.html">Etsy Dashboard</a> &middot;
+      <a href="debt-payoff-calculator.html">Debt Calculator</a> &middot;
+      <a href="freelance-tax-dashboard.html">Freelance Tax</a> &middot;
+      <a href="rental-property-tracker.html">Property Tracker</a> &middot;
+      <a href="inventory-tracker.html">Inventory</a> &middot;
+      <a href="employee-payroll.html">Payroll</a> &middot;
+      <a href="adhd-productivity-system.html">ADHD Planner</a> &middot;
+      <a href="pet-care-tracker.html">Pet Care</a> &middot;
+      <a href="wedding-budget-tracker.html">Wedding</a> &middot;
+      <a href="home-maintenance-tracker.html">Home Care</a> &middot;
+      <a href="meal-planner.html">Meal Planner</a> &middot;
+      <a href="teacher-grade-book.html">Grade Book</a> &middot;
+      <a href="garden-planner.html">Garden</a> &middot;
+      <a href="car-maintenance-log.html">Car Log</a> &middot;
+      <a href="bundle.html">Bundle</a> &middot;
+      <a href="about.html">About</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
