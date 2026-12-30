@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="_pgvWWnPm1fer9_kq5yrwdEYykM0p75Z2vaag771QLw">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXHJRY0BFR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FXHJRY0BFR');</script>
+
+<title>Meal Planner &amp; Auto Grocery List — Weekly Menu &amp; Nutrition Tracker | SmartDigitalHQ</title>
+<meta name="description" content="Plan weekly meals and auto-generate your grocery list. 7 tabs: recipe bank, nutrition tracker, pantry inventory, food budget tracker, meal prep guide. $14.99.">
+<meta name="keywords" content="meal planner spreadsheet, weekly meal planner google sheets, grocery list template, meal prep planner, nutrition tracker spreadsheet, food budget tracker, recipe organizer">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartdigitalhq.github.io/"},{"@type":"ListItem","position":2,"name":"Meal Planner","item":"https://smartdigitalhq.github.io/meal-planner.html"}]}</script>
+<link rel="canonical" href="https://smartdigitalhq.github.io/meal-planner.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<meta property="og:title" content="Meal Planner &amp; Auto Grocery List | SmartDigitalHQ">
+<meta property="og:description" content="Plan weekly meals and auto-generate your grocery list. Recipe bank, nutrition tracker, meal prep guide. $14.99.">
+<meta property="og:type" content="product">
+<meta property="og:url" content="https://smartdigitalhq.github.io/meal-planner.html">
+<meta property="og:image" content="https://smartdigitalhq.github.io/images/prod015_mockup.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meal Planner &amp; Auto Grocery List | SmartDigitalHQ">
+<meta name="twitter:description" content="Weekly meal planner with auto grocery list, recipe bank, nutrition tracker. $14.99.">
+<meta name="twitter:image" content="https://smartdigitalhq.github.io/images/prod015_mockup.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#FAFAF8; --surface:#FFFFFF; --text:#1A1A2E; --text-secondary:#555566; --accent:#00B894; --accent-dark:#009975; --border:#E8E8E8; --font-display:'Space Grotesk',sans-serif; --font-body:'DM Sans',sans-serif; color-scheme:light; }
+@media(prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --bg:#0D1117; --surface:#161B22; --text:#E6EDF3; --text-secondary:#8B949E; --accent:#00D4AA; --accent-dark:#00B894; --border:#30363D; color-scheme:dark; } }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6}
+.container{max-width:760px;margin:0 auto;padding:0 20px}
+nav{padding:16px 0;border-bottom:1px solid var(--border)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+nav a{color:var(--accent);text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:14px}
+nav .back{color:var(--text-secondary);font-weight:500}
+.product-hero{padding:60px 0 40px;text-align:center}
+.product-hero .label{display:inline-block;padding:4px 14px;border-radius:100px;font-size:12px;font-weight:700;letter-spacing:0.05em;background:rgba(0,184,148,0.15);color:#00B894;margin-bottom:16px}
+.product-hero h1{font-family:var(--font-display);font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.2;margin-bottom:16px}
+.product-hero .subtitle{font-size:18px;color:var(--text-secondary);max-width:540px;margin:0 auto 24px}
+.product-hero .price-row{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px}
+.product-hero .price{font-family:var(--font-display);font-size:42px;font-weight:700;color:var(--accent)}
+.product-hero .price .currency{font-size:22px;vertical-align:super}
+.buy-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:14px 28px;border-radius:10px;font-family:var(--font-body);font-size:15px;font-weight:600;text-decoration:none;transition:opacity 0.2s}
+.btn:hover{opacity:0.85}
+.btn-primary{background:var(--accent);color:white}
+.btn-secondary{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.product-img{margin:40px 0;text-align:center}
+.product-img img{max-width:100%;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,0.1)}
+.section{padding:48px 0;border-top:1px solid var(--border)}
+.section h2{font-family:var(--font-display);font-size:24px;margin-bottom:20px}
+.section p,.section li{color:var(--text-secondary);margin-bottom:12px;line-height:1.7}
+.section ul{list-style:none;padding:0}
+.section li{padding:8px 0;display:flex;align-items:flex-start;gap:8px}
+.section li::before{content:"\2713";color:var(--accent);font-weight:700;flex-shrink:0}
+.tabs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.tab-item{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.tab-item strong{display:block;font-family:var(--font-display);margin-bottom:4px}
+.tab-item span{font-size:13px;color:var(--text-secondary)}
+.guarantee-box{background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:32px;text-align:center;margin:40px 0}
+.guarantee-box h3{font-family:var(--font-display);font-size:20px;margin-bottom:8px;color:var(--accent)}
+.guarantee-box p{font-size:14px;color:var(--text-secondary);max-width:480px;margin:0 auto}
+.cta-bottom{text-align:center;padding:48px 0}
+.cta-bottom h2{font-family:var(--font-display);font-size:24px;margin-bottom:16px}
+.cta-bottom p{color:var(--text-secondary);margin-bottom:24px}
+footer{padding:32px 0;text-align:center;border-top:1px solid var(--border);color:var(--text-secondary);font-size:13px}
+footer a{color:var(--accent);text-decoration:none}
+@media(max-width:600px){.buy-buttons{flex-direction:column;align-items:stretch} .tabs-grid{grid-template-columns:1fr}}
+.product-video-section { margin: 32px 0; text-align: center; }
+.product-video-section video { max-width: 100%; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+.product-video-section .video-caption { font-size: 13px; color: var(--text-secondary); margin-top: 8px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Meal Planner & Auto Grocery List",
+  "description": "Weekly meal planning system with auto-generated grocery list, recipe bank with 30 meals, nutrition tracker, pantry inventory, food budget tracker, and meal prep guide. Works in Google Sheets and Excel.",
+  "image": "https://smartdigitalhq.github.io/images/prod015_mockup.jpg",
+  "brand": {"@type": "Brand", "name": "SmartDigitalHQ"},
+  "offers": {
+    "@type": "Offer",
+    "price": "14.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://elbachasoul.gumroad.com/l/meal-planner"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How does the auto grocery list work?", "acceptedAnswer": {"@type": "Answer", "text": "When you fill in your weekly meal plan, the grocery list tab pulls ingredients from your Recipe Bank using lookup formulas. It groups items by store section (produce, dairy, meat, etc.) and shows estimated costs. Check items off as you shop."}},
+    {"@type": "Question", "name": "Does it include recipes?", "acceptedAnswer": {"@type": "Answer", "text": "The Recipe Bank comes pre-populated with 30 example meals across breakfast, lunch, dinner, and snacks. Each has calories, macros, prep time, difficulty, and ingredients. Add your own recipes to build your personal meal library."}},
+    {"@type": "Question", "name": "Can I track calories and macros?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Nutrition Tracker logs daily intake with calories, protein, carbs, fat, and water. Set your personal targets and see daily and weekly comparisons with color-coded indicators showing whether you are on track."}},
+    {"@type": "Question", "name": "Does it work for special diets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each recipe has diet tags (Vegetarian, Vegan, Gluten-Free, Keto, Paleo, Dairy-Free) so you can filter meals that fit your dietary needs. The Weekly Planner works with any eating style."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="/">S SmartDigitalHQ</a>
+    <a href="/" class="back">&larr; All Products</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <div class="product-hero">
+    <span class="label">HEALTH &amp; NUTRITION</span>
+    <h1>Meal Planner &amp; Auto Grocery List</h1>
+    <p class="subtitle">Plan your meals. Auto-generate your grocery list. Stop wasting food and money.</p>
+    <div class="price-row">
+      <div class="price"><span class="currency">$</span>14<sup>.99</sup></div>
+    </div>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/meal-planner" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $14.99</a>
+      <a href="https://elbachasoul.gumroad.com/l/meal-planner" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy</a>
+    </div>
+  </div>
+
+  <div class="product-img">
+    <img src="images/prod015_mockup.jpg" alt="Meal Planner spreadsheet with weekly menu, auto grocery list, recipe bank and nutrition tracker" width="1200" height="900">
+  </div>
+
+  <div class="section">
+    <h2>What You Get</h2>
+    <ul>
+      <li>7 connected tabs that work as one meal management system</li>
+      <li>Works in both Microsoft Excel and Google Sheets</li>
+      <li>Weekly meal planner for Breakfast, Lunch, Dinner, and Snacks</li>
+      <li>Auto-generated grocery list organized by store section</li>
+      <li>Recipe bank pre-loaded with 30 meals (add your own)</li>
+      <li>Nutrition tracker with calorie and macro logging</li>
+      <li>Pantry inventory with expiration date alerts</li>
+      <li>Food budget tracker with cost-per-meal calculations</li>
+      <li>Meal prep guide for batch cooking days</li>
+      <li>Instant download — plan your first week in 15 minutes</li>
+      <li>Lifetime access with free updates</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>7 Connected Meal Management Tabs</h2>
+    <p>Plan, shop, cook, and track — all in one spreadsheet:</p>
+    <div class="tabs-grid">
+      <div class="tab-item"><strong>Weekly Planner</strong><span>7-day meal plan with daily calorie and macro totals</span></div>
+      <div class="tab-item"><strong>Recipe Bank</strong><span>30 pre-loaded meals with calories, macros, diet tags</span></div>
+      <div class="tab-item"><strong>Auto Grocery List</strong><span>Ingredients pulled from your plan, grouped by aisle</span></div>
+      <div class="tab-item"><strong>Pantry Inventory</strong><span>What you have, expiration dates, restock alerts</span></div>
+      <div class="tab-item"><strong>Nutrition Tracker</strong><span>Daily intake log with target vs actual comparison</span></div>
+      <div class="tab-item"><strong>Budget Tracker</strong><span>Food spending by category, cost per meal</span></div>
+      <div class="tab-item"><strong>Meal Prep Guide</strong><span>Batch cooking planner with storage and reheat info</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Who This Is For</h2>
+    <ul>
+      <li>Anyone who stares at the fridge wondering what to cook</li>
+      <li>Families who want to eat healthier without spending hours planning</li>
+      <li>Meal preppers who batch-cook on weekends</li>
+      <li>People tracking calories, protein, or macros for health or fitness goals</li>
+      <li>Budget-conscious households who want to reduce food waste and spending</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>The Auto Grocery List: Your Biggest Time Saver</h2>
+    <p>This is the feature that makes this spreadsheet worth every penny. Fill in your weekly meal plan, and the Grocery List tab automatically pulls every ingredient you need from your Recipe Bank. Items are grouped by store section — produce, dairy, meat, grains, frozen, spices — so you can shop efficiently without backtracking through aisles.</p>
+    <p>Each item shows the estimated cost, and the total at the bottom gives you your weekly grocery estimate before you leave the house. Check items off as you shop. No more forgetting ingredients. No more impulse buys because you did not have a plan.</p>
+  </div>
+
+  <div class="section">
+    <h2>Stop Wasting Food and Money</h2>
+    <p>The average household wastes $1,500 worth of food per year. The Pantry Inventory tab helps you use what you already have before buying more. It tracks quantities, expiration dates, and flags items that need to be used soon.</p>
+    <p>The Budget Tracker shows exactly where your food money goes: groceries, dining out, coffee, delivery, and snacks. The cost-per-meal calculation often surprises people — a home-cooked dinner costs $3-5 per person compared to $15-20 eating out. Seeing the numbers makes better choices automatic.</p>
+  </div>
+
+  <div class="section">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>How does the auto grocery list work?</strong><br>When you fill in your weekly meal plan, the grocery list pulls ingredients from your Recipe Bank using lookup formulas. Items are grouped by store section with estimated costs.</p>
+    <p><strong>Does it include recipes?</strong><br>30 example meals pre-loaded across breakfast, lunch, dinner, and snacks. Each has calories, macros, prep time, difficulty, and ingredients. Add your own to build your personal library.</p>
+    <p><strong>Can I track calories and macros?</strong><br>Yes. The Nutrition Tracker logs daily intake with targets vs actual comparison and color-coded indicators.</p>
+    <p><strong>Does it work for special diets?</strong><br>Yes. Each recipe has diet tags (Vegetarian, Vegan, Gluten-Free, Keto, Paleo, Dairy-Free) for easy filtering.</p>
+  </div>
+
+  <div class="guarantee-box">
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Not satisfied? Get a full refund within 30 days — no questions asked.</p>
+  </div>
+
+  <div class="cta-bottom">
+    <h2>Eat Better. Spend Less. Waste Nothing.</h2>
+    <p>Get the Meal Planner now — or save with the <a href="bundle.html">Digital Toolkit Bundle</a>.</p>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/meal-planner" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $14.99</a>
+      <a href="https://elbachasoul.gumroad.com/l/meal-planner" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 SmartDigitalHQ. Ready-to-use digital tools for small businesses.</p>
+    <p style="margin-top:8px">
+      <a href="/">Home</a> &middot;
+      <a href="ai-marketing-prompts.html">AI Prompts</a> &middot;
+      <a href="finance-tracker.html">Finance Tracker</a> &middot;
+      <a href="social-media-planner.html">Social Media</a> &middot;
+      <a href="client-crm.html">Client CRM</a> &middot;
+      <a href="etsy-seller-dashboard.html">Etsy Dashboard</a> &middot;
+      <a href="debt-payoff-calculator.html">Debt Calculator</a> &middot;
+      <a href="freelance-tax-dashboard.html">Freelance Tax</a> &middot;
+      <a href="rental-property-tracker.html">Property Tracker</a> &middot;
+      <a href="inventory-tracker.html">Inventory</a> &middot;
+      <a href="employee-payroll.html">Payroll</a> &middot;
+      <a href="adhd-productivity-system.html">ADHD Planner</a> &middot;
+      <a href="pet-care-tracker.html">Pet Care</a> &middot;
+      <a href="wedding-budget-tracker.html">Wedding</a> &middot;
+      <a href="home-maintenance-tracker.html">Home Care</a> &middot;
+      <a href="meal-planner.html">Meal Planner</a> &middot;
+      <a href="bundle.html">Bundle</a> &middot;
+      <a href="about.html">About</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

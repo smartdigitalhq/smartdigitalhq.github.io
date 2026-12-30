@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="_pgvWWnPm1fer9_kq5yrwdEYykM0p75Z2vaag771QLw">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXHJRY0BFR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FXHJRY0BFR');</script>
+
+<title>Pet Care Tracker — Vet Records, Medication &amp; Expense Manager | SmartDigitalHQ</title>
+<meta name="description" content="Complete pet care management system: vet visit log, medication tracker, feeding schedule, grooming calendar, expense dashboard. Up to 5 pets. $14.99.">
+<meta name="keywords" content="pet care tracker spreadsheet, dog health tracker, cat vet records, pet medication tracker, pet expense tracker google sheets, multi pet organizer">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartdigitalhq.github.io/"},{"@type":"ListItem","position":2,"name":"Pet Care Tracker","item":"https://smartdigitalhq.github.io/pet-care-tracker.html"}]}</script>
+<link rel="canonical" href="https://smartdigitalhq.github.io/pet-care-tracker.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<meta property="og:title" content="Pet Care Tracker — Vet Records, Medication &amp; Expense Manager | SmartDigitalHQ">
+<meta property="og:description" content="Complete pet care system: vet visits, medications, feeding, grooming, expenses. Up to 5 pets. $14.99.">
+<meta property="og:type" content="product">
+<meta property="og:url" content="https://smartdigitalhq.github.io/pet-care-tracker.html">
+<meta property="og:image" content="https://smartdigitalhq.github.io/images/prod012_mockup.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pet Care Tracker — Vet Records &amp; Expense Manager | SmartDigitalHQ">
+<meta name="twitter:description" content="Complete pet care management system for up to 5 pets. $14.99.">
+<meta name="twitter:image" content="https://smartdigitalhq.github.io/images/prod012_mockup.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#FAFAF8; --surface:#FFFFFF; --text:#1A1A2E; --text-secondary:#555566; --accent:#00B894; --accent-dark:#009975; --border:#E8E8E8; --font-display:'Space Grotesk',sans-serif; --font-body:'DM Sans',sans-serif; color-scheme:light; }
+@media(prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --bg:#0D1117; --surface:#161B22; --text:#E6EDF3; --text-secondary:#8B949E; --accent:#00D4AA; --accent-dark:#00B894; --border:#30363D; color-scheme:dark; } }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6}
+.container{max-width:760px;margin:0 auto;padding:0 20px}
+nav{padding:16px 0;border-bottom:1px solid var(--border)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+nav a{color:var(--accent);text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:14px}
+nav .back{color:var(--text-secondary);font-weight:500}
+.product-hero{padding:60px 0 40px;text-align:center}
+.product-hero .label{display:inline-block;padding:4px 14px;border-radius:100px;font-size:12px;font-weight:700;letter-spacing:0.05em;background:rgba(0,184,148,0.15);color:#00B894;margin-bottom:16px}
+.product-hero h1{font-family:var(--font-display);font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.2;margin-bottom:16px}
+.product-hero .subtitle{font-size:18px;color:var(--text-secondary);max-width:540px;margin:0 auto 24px}
+.product-hero .price-row{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px}
+.product-hero .price{font-family:var(--font-display);font-size:42px;font-weight:700;color:var(--accent)}
+.product-hero .price .currency{font-size:22px;vertical-align:super}
+.buy-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:14px 28px;border-radius:10px;font-family:var(--font-body);font-size:15px;font-weight:600;text-decoration:none;transition:opacity 0.2s}
+.btn:hover{opacity:0.85}
+.btn-primary{background:var(--accent);color:white}
+.btn-secondary{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.product-img{margin:40px 0;text-align:center}
+.product-img img{max-width:100%;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,0.1)}
+.section{padding:48px 0;border-top:1px solid var(--border)}
+.section h2{font-family:var(--font-display);font-size:24px;margin-bottom:20px}
+.section p,.section li{color:var(--text-secondary);margin-bottom:12px;line-height:1.7}
+.section ul{list-style:none;padding:0}
+.section li{padding:8px 0;display:flex;align-items:flex-start;gap:8px}
+.section li::before{content:"\2713";color:var(--accent);font-weight:700;flex-shrink:0}
+.tabs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.tab-item{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.tab-item strong{display:block;font-family:var(--font-display);margin-bottom:4px}
+.tab-item span{font-size:13px;color:var(--text-secondary)}
+.guarantee-box{background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:32px;text-align:center;margin:40px 0}
+.guarantee-box h3{font-family:var(--font-display);font-size:20px;margin-bottom:8px;color:var(--accent)}
+.guarantee-box p{font-size:14px;color:var(--text-secondary);max-width:480px;margin:0 auto}
+.cta-bottom{text-align:center;padding:48px 0}
+.cta-bottom h2{font-family:var(--font-display);font-size:24px;margin-bottom:16px}
+.cta-bottom p{color:var(--text-secondary);margin-bottom:24px}
+footer{padding:32px 0;text-align:center;border-top:1px solid var(--border);color:var(--text-secondary);font-size:13px}
+footer a{color:var(--accent);text-decoration:none}
+@media(max-width:600px){.buy-buttons{flex-direction:column;align-items:stretch} .tabs-grid{grid-template-columns:1fr}}
+.product-video-section { margin: 32px 0; text-align: center; }
+.product-video-section video { max-width: 100%; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+.product-video-section .video-caption { font-size: 13px; color: var(--text-secondary); margin-top: 8px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Pet Care Tracker — Vet Records, Medication & Expense Manager",
+  "description": "Complete pet care management system with 7 tabs: pet profiles, vet visits, medication tracker, feeding schedule, grooming calendar, expense dashboard, emergency info. Manage up to 5 pets. Works in Google Sheets and Excel.",
+  "image": "https://smartdigitalhq.github.io/images/prod012_mockup.jpg",
+  "brand": {"@type": "Brand", "name": "SmartDigitalHQ"},
+  "offers": {
+    "@type": "Offer",
+    "price": "14.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://elbachasoul.gumroad.com/l/pet-care-tracker"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How many pets can I track?", "acceptedAnswer": {"@type": "Answer", "text": "Up to 5 pets in one spreadsheet. Each pet gets its own profile with breed, weight, vet info, allergies, and special needs. All tabs support multi-pet tracking with dropdown selectors."}},
+    {"@type": "Question", "name": "Does it work for dogs and cats?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The tracker works for dogs, cats, birds, fish, rabbits, and other pets. The species dropdown lets you categorize each pet, and all tracking features (vet visits, medications, feeding, grooming) apply to any animal."}},
+    {"@type": "Question", "name": "Can I track medication refill dates?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Medication Tracker automatically calculates days remaining and flags refills needed within 7 days using conditional formatting. You will never miss a refill deadline."}},
+    {"@type": "Question", "name": "Does it calculate total pet expenses?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Expense Dashboard breaks down costs by category (vet, food, grooming, medication, supplies, insurance) and shows per-pet monthly costs, annual projections, and budget vs actual comparisons."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="/">S SmartDigitalHQ</a>
+    <a href="/" class="back">&larr; All Products</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <div class="product-hero">
+    <span class="label">PET CARE</span>
+    <h1>Pet Care Tracker — Vet Records, Medication &amp; Expense Manager</h1>
+    <p class="subtitle">Everything your pet needs, organized in one place. Track up to 5 pets.</p>
+    <div class="price-row">
+      <div class="price"><span class="currency">$</span>14<sup>.99</sup></div>
+    </div>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/pet-care-tracker" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $14.99</a>
+      <a href="https://elbachasoul.gumroad.com/l/pet-care-tracker" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy</a>
+    </div>
+  </div>
+
+  <div class="product-img">
+    <img src="images/prod012_mockup.jpg" alt="Pet Care Tracker spreadsheet with vet records, medication tracker and expense dashboard for multiple pets" width="1200" height="900">
+  </div>
+
+  <div class="section">
+    <h2>What You Get</h2>
+    <ul>
+      <li>7 comprehensive tabs covering every aspect of pet care</li>
+      <li>Works in both Microsoft Excel and Google Sheets</li>
+      <li>Track up to 5 pets in one spreadsheet</li>
+      <li>Vet visit log with cost tracking and insurance coverage</li>
+      <li>Medication tracker with auto-calculated refill alerts</li>
+      <li>Feeding schedule with weight trend monitoring</li>
+      <li>Grooming calendar with overdue alerts</li>
+      <li>Expense dashboard with per-pet cost breakdown</li>
+      <li>Emergency reference card with critical info at a glance</li>
+      <li>Instant download — set up in under 5 minutes</li>
+      <li>Lifetime access with free updates</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>7 Care Management Tabs</h2>
+    <p>Everything a responsible pet owner needs to stay organized:</p>
+    <div class="tabs-grid">
+      <div class="tab-item"><strong>Pet Profiles</strong><span>Name, breed, weight, vet info, allergies, microchip</span></div>
+      <div class="tab-item"><strong>Vet Visits</strong><span>Medical history, costs, insurance tracking</span></div>
+      <div class="tab-item"><strong>Medication Tracker</strong><span>Dosage, refill alerts, cost per month</span></div>
+      <div class="tab-item"><strong>Feeding Schedule</strong><span>Portions, food costs, weight tracking</span></div>
+      <div class="tab-item"><strong>Grooming &amp; Care</strong><span>Service calendar with overdue alerts</span></div>
+      <div class="tab-item"><strong>Expense Dashboard</strong><span>Monthly costs by category, budget vs actual</span></div>
+      <div class="tab-item"><strong>Emergency Info</strong><span>Quick reference with critical details per pet</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Who This Is For</h2>
+    <ul>
+      <li>Dog and cat owners who want to stay on top of vet appointments and medications</li>
+      <li>Multi-pet households that need one place to track everything</li>
+      <li>Pet parents managing chronic conditions or complex medication schedules</li>
+      <li>Anyone who wants to know exactly how much their pets cost per month</li>
+      <li>Pet sitters and foster parents who need organized care records</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Never Miss a Medication Refill or Vet Appointment</h2>
+    <p>The Medication Tracker calculates how many days of medication remain and highlights entries in red when a refill is needed within 7 days. No more emergency pharmacy runs or missed doses because you forgot to reorder.</p>
+    <p>The Grooming &amp; Care tab works the same way — it calculates the next due date for every service (baths, nail trims, flea treatments, dental cleanings) based on the recommended frequency and flags overdue items automatically.</p>
+  </div>
+
+  <div class="section">
+    <h2>Know Exactly What Your Pets Cost</h2>
+    <p>The Expense Dashboard gives you a clear picture of your pet spending. See monthly costs broken down by category: vet visits, food, grooming, medications, supplies, and insurance. Compare spending per pet, track budget vs actual, and see annual projections.</p>
+    <p>Many pet owners are surprised to discover their actual costs. This tracker removes the guesswork so you can budget accurately and make informed decisions about pet insurance, food quality, and preventive care investments.</p>
+  </div>
+
+  <div class="section">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>How many pets can I track?</strong><br>Up to 5 pets in one spreadsheet. Each pet gets its own profile with breed, weight, vet info, allergies, and special needs. All tabs support multi-pet tracking with dropdown selectors.</p>
+    <p><strong>Does it work for dogs and cats?</strong><br>Yes. The tracker works for dogs, cats, birds, fish, rabbits, and other pets. The species dropdown lets you categorize each pet, and all tracking features apply to any animal.</p>
+    <p><strong>Can I track medication refill dates?</strong><br>Yes. The Medication Tracker automatically calculates days remaining and flags refills needed within 7 days using conditional formatting.</p>
+    <p><strong>Does it calculate total pet expenses?</strong><br>Yes. The Expense Dashboard breaks down costs by category and shows per-pet monthly costs, annual projections, and budget vs actual comparisons.</p>
+  </div>
+
+  <div class="guarantee-box">
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Not satisfied? Get a full refund within 30 days — no questions asked.</p>
+  </div>
+
+  <div class="cta-bottom">
+    <h2>Give Your Pets the Organized Care They Deserve</h2>
+    <p>Get the Pet Care Tracker now — or save with the <a href="bundle.html">Digital Toolkit Bundle</a>.</p>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/pet-care-tracker" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $14.99</a>
+      <a href="https://elbachasoul.gumroad.com/l/pet-care-tracker" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 SmartDigitalHQ. Ready-to-use digital tools for small businesses.</p>
+    <p style="margin-top:8px">
+      <a href="/">Home</a> &middot;
+      <a href="ai-marketing-prompts.html">AI Prompts</a> &middot;
+      <a href="finance-tracker.html">Finance Tracker</a> &middot;
+      <a href="social-media-planner.html">Social Media</a> &middot;
+      <a href="client-crm.html">Client CRM</a> &middot;
+      <a href="etsy-seller-dashboard.html">Etsy Dashboard</a> &middot;
+      <a href="debt-payoff-calculator.html">Debt Calculator</a> &middot;
+      <a href="freelance-tax-dashboard.html">Freelance Tax</a> &middot;
+      <a href="rental-property-tracker.html">Property Tracker</a> &middot;
+      <a href="inventory-tracker.html">Inventory</a> &middot;
+      <a href="employee-payroll.html">Payroll</a> &middot;
+      <a href="adhd-productivity-system.html">ADHD Planner</a> &middot;
+      <a href="pet-care-tracker.html">Pet Care</a> &middot;
+      <a href="wedding-budget-tracker.html">Wedding</a> &middot;
+      <a href="home-maintenance-tracker.html">Home Care</a> &middot;
+      <a href="meal-planner.html">Meal Planner</a> &middot;
+      <a href="bundle.html">Bundle</a> &middot;
+      <a href="about.html">About</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

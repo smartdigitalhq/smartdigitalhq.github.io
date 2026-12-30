@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="_pgvWWnPm1fer9_kq5yrwdEYykM0p75Z2vaag771QLw">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXHJRY0BFR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FXHJRY0BFR');</script>
+
+<title>Home Maintenance &amp; Renovation Tracker — Homeowner Spreadsheet | SmartDigitalHQ</title>
+<meta name="description" content="Track home maintenance schedules, renovation projects, contractor info, appliance warranties and home expenses. 7 tabs with 40+ pre-loaded tasks. $17.99.">
+<meta name="keywords" content="home maintenance tracker spreadsheet, home renovation budget tracker, home repair schedule, appliance warranty tracker, homeowner spreadsheet google sheets, home improvement tracker">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartdigitalhq.github.io/"},{"@type":"ListItem","position":2,"name":"Home Maintenance Tracker","item":"https://smartdigitalhq.github.io/home-maintenance-tracker.html"}]}</script>
+<link rel="canonical" href="https://smartdigitalhq.github.io/home-maintenance-tracker.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<meta property="og:title" content="Home Maintenance &amp; Renovation Tracker | SmartDigitalHQ">
+<meta property="og:description" content="7-tab homeowner tracker: maintenance schedule, renovation projects, contractors, warranties, expenses. $17.99.">
+<meta property="og:type" content="product">
+<meta property="og:url" content="https://smartdigitalhq.github.io/home-maintenance-tracker.html">
+<meta property="og:image" content="https://smartdigitalhq.github.io/images/prod014_mockup.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home Maintenance &amp; Renovation Tracker | SmartDigitalHQ">
+<meta name="twitter:description" content="Complete homeowner tracker: maintenance, renovations, contractors, warranties. $17.99.">
+<meta name="twitter:image" content="https://smartdigitalhq.github.io/images/prod014_mockup.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#FAFAF8; --surface:#FFFFFF; --text:#1A1A2E; --text-secondary:#555566; --accent:#00B894; --accent-dark:#009975; --border:#E8E8E8; --font-display:'Space Grotesk',sans-serif; --font-body:'DM Sans',sans-serif; color-scheme:light; }
+@media(prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --bg:#0D1117; --surface:#161B22; --text:#E6EDF3; --text-secondary:#8B949E; --accent:#00D4AA; --accent-dark:#00B894; --border:#30363D; color-scheme:dark; } }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6}
+.container{max-width:760px;margin:0 auto;padding:0 20px}
+nav{padding:16px 0;border-bottom:1px solid var(--border)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+nav a{color:var(--accent);text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:14px}
+nav .back{color:var(--text-secondary);font-weight:500}
+.product-hero{padding:60px 0 40px;text-align:center}
+.product-hero .label{display:inline-block;padding:4px 14px;border-radius:100px;font-size:12px;font-weight:700;letter-spacing:0.05em;background:rgba(0,184,148,0.15);color:#00B894;margin-bottom:16px}
+.product-hero h1{font-family:var(--font-display);font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.2;margin-bottom:16px}
+.product-hero .subtitle{font-size:18px;color:var(--text-secondary);max-width:540px;margin:0 auto 24px}
+.product-hero .price-row{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px}
+.product-hero .price{font-family:var(--font-display);font-size:42px;font-weight:700;color:var(--accent)}
+.product-hero .price .currency{font-size:22px;vertical-align:super}
+.buy-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:14px 28px;border-radius:10px;font-family:var(--font-body);font-size:15px;font-weight:600;text-decoration:none;transition:opacity 0.2s}
+.btn:hover{opacity:0.85}
+.btn-primary{background:var(--accent);color:white}
+.btn-secondary{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.product-img{margin:40px 0;text-align:center}
+.product-img img{max-width:100%;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,0.1)}
+.section{padding:48px 0;border-top:1px solid var(--border)}
+.section h2{font-family:var(--font-display);font-size:24px;margin-bottom:20px}
+.section p,.section li{color:var(--text-secondary);margin-bottom:12px;line-height:1.7}
+.section ul{list-style:none;padding:0}
+.section li{padding:8px 0;display:flex;align-items:flex-start;gap:8px}
+.section li::before{content:"\2713";color:var(--accent);font-weight:700;flex-shrink:0}
+.tabs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.tab-item{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.tab-item strong{display:block;font-family:var(--font-display);margin-bottom:4px}
+.tab-item span{font-size:13px;color:var(--text-secondary)}
+.guarantee-box{background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:32px;text-align:center;margin:40px 0}
+.guarantee-box h3{font-family:var(--font-display);font-size:20px;margin-bottom:8px;color:var(--accent)}
+.guarantee-box p{font-size:14px;color:var(--text-secondary);max-width:480px;margin:0 auto}
+.cta-bottom{text-align:center;padding:48px 0}
+.cta-bottom h2{font-family:var(--font-display);font-size:24px;margin-bottom:16px}
+.cta-bottom p{color:var(--text-secondary);margin-bottom:24px}
+footer{padding:32px 0;text-align:center;border-top:1px solid var(--border);color:var(--text-secondary);font-size:13px}
+footer a{color:var(--accent);text-decoration:none}
+@media(max-width:600px){.buy-buttons{flex-direction:column;align-items:stretch} .tabs-grid{grid-template-columns:1fr}}
+.product-video-section { margin: 32px 0; text-align: center; }
+.product-video-section video { max-width: 100%; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+.product-video-section .video-caption { font-size: 13px; color: var(--text-secondary); margin-top: 8px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Home Maintenance & Renovation Tracker",
+  "description": "Complete homeowner management system with 7 tabs: maintenance schedule with 40+ pre-loaded tasks, renovation project tracker, contractor directory, expense log, appliance inventory with warranty alerts, home value tracker. Works in Google Sheets and Excel.",
+  "image": "https://smartdigitalhq.github.io/images/prod014_mockup.jpg",
+  "brand": {"@type": "Brand", "name": "SmartDigitalHQ"},
+  "offers": {
+    "@type": "Offer",
+    "price": "17.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://elbachasoul.gumroad.com/l/home-maintenance-tracker"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What maintenance tasks are pre-loaded?", "acceptedAnswer": {"@type": "Answer", "text": "40+ common tasks across 8 categories: HVAC filter changes, gutter cleaning, smoke detector testing, water heater flushing, roof inspection, pest treatment, lawn care, appliance cleaning, and more. Each task has a recommended frequency and season."}},
+    {"@type": "Question", "name": "Can I track renovation project budgets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Renovation Projects tab tracks original budget vs actual spend with automatic variance calculations, contractor assignments, permit status, timeline tracking, and ROI estimates for each project."}},
+    {"@type": "Question", "name": "Does it track appliance warranties?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Appliance Inventory tab stores brand, model, serial number, purchase date, and warranty expiration for every major item. Conditional formatting highlights warranties expiring within 30 days."}},
+    {"@type": "Question", "name": "Can I use this for a rental property?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The tracker works for any property. If you manage rental properties, pair it with our Rental Property Investment Tracker for complete financial and maintenance coverage."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="/">S SmartDigitalHQ</a>
+    <a href="/" class="back">&larr; All Products</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <div class="product-hero">
+    <span class="label">HOMEOWNER TOOLS</span>
+    <h1>Home Maintenance &amp; Renovation Tracker</h1>
+    <p class="subtitle">Stop forgetting maintenance. Stop overspending on renovations. One spreadsheet, total control.</p>
+    <div class="price-row">
+      <div class="price"><span class="currency">$</span>17<sup>.99</sup></div>
+    </div>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/home-maintenance-tracker" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $17.99</a>
+      <a href="https://elbachasoul.gumroad.com/l/home-maintenance-tracker" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy</a>
+    </div>
+  </div>
+
+  <div class="product-img">
+    <img src="images/prod014_mockup.jpg" alt="Home Maintenance and Renovation Tracker spreadsheet with seasonal schedule, contractor directory and expense log" width="1200" height="900">
+  </div>
+
+  <div class="section">
+    <h2>What You Get</h2>
+    <ul>
+      <li>7 purpose-built tabs for complete home management</li>
+      <li>Works in both Microsoft Excel and Google Sheets</li>
+      <li>40+ pre-loaded maintenance tasks organized by season and frequency</li>
+      <li>Automatic overdue alerts with color-coded status indicators</li>
+      <li>Renovation project tracker with budget variance and ROI calculations</li>
+      <li>Contractor directory with ratings, rates, and license tracking</li>
+      <li>Complete expense log with tax-deductible item flagging</li>
+      <li>Appliance inventory with warranty expiration alerts</li>
+      <li>Home value and equity tracker over time</li>
+      <li>Instant download — set up in under 10 minutes</li>
+      <li>Lifetime access with free updates</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>7 Homeowner Management Tabs</h2>
+    <p>Everything you need to protect your biggest investment:</p>
+    <div class="tabs-grid">
+      <div class="tab-item"><strong>Dashboard</strong><span>Property overview, budget tracking, upcoming and overdue tasks</span></div>
+      <div class="tab-item"><strong>Maintenance Schedule</strong><span>40+ seasonal tasks with auto-calculated due dates</span></div>
+      <div class="tab-item"><strong>Contractor Directory</strong><span>Contacts, ratings, rates, license and insurance info</span></div>
+      <div class="tab-item"><strong>Renovation Projects</strong><span>Budget vs actual, timeline, permits, ROI estimates</span></div>
+      <div class="tab-item"><strong>Expense Log</strong><span>All home costs by category, tax deductible flagging</span></div>
+      <div class="tab-item"><strong>Appliance Inventory</strong><span>Warranties, service history, replacement planning</span></div>
+      <div class="tab-item"><strong>Home Value Tracker</strong><span>Equity growth, annual cost of ownership</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Who This Is For</h2>
+    <ul>
+      <li>First-time homeowners who need a maintenance roadmap</li>
+      <li>Homeowners tired of expensive emergency repairs from missed maintenance</li>
+      <li>Anyone planning or managing a home renovation project</li>
+      <li>Landlords tracking maintenance and expenses across properties</li>
+      <li>Anyone who wants to know the true cost of homeownership</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Preventive Maintenance Saves Thousands</h2>
+    <p>A skipped HVAC filter change costs $5. A failed HVAC system costs $5,000-$10,000. The Maintenance Schedule tab makes sure nothing falls through the cracks. Each of the 40+ pre-loaded tasks has a recommended frequency (monthly, quarterly, semi-annual, or annual) and a season.</p>
+    <p>When you complete a task, the spreadsheet automatically calculates the next due date. Conditional formatting makes overdue items impossible to miss: green means done, yellow means upcoming, red means overdue. At a glance, you know exactly what needs attention this month.</p>
+  </div>
+
+  <div class="section">
+    <h2>Renovation Budget Control</h2>
+    <p>Home renovations are notorious for going over budget. The Renovation Projects tab tracks every project from planning through completion: original budget, current budget, actual spend, days over or under schedule, and whether permits are obtained.</p>
+    <p>The ROI estimate helps you prioritize projects that add the most value to your home. A kitchen renovation that costs $25,000 but adds $35,000 in value is a better investment than a $15,000 bathroom remodel that adds $12,000. The spreadsheet does this math for you.</p>
+  </div>
+
+  <div class="section">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>What maintenance tasks are pre-loaded?</strong><br>40+ common tasks across 8 categories: HVAC filter changes, gutter cleaning, smoke detector testing, water heater flushing, roof inspection, pest treatment, lawn care, appliance cleaning, and more.</p>
+    <p><strong>Can I track renovation project budgets?</strong><br>Yes. Original budget vs actual spend with automatic variance calculations, contractor assignments, permit status, timeline tracking, and ROI estimates.</p>
+    <p><strong>Does it track appliance warranties?</strong><br>Yes. Brand, model, serial number, purchase date, and warranty expiration for every major item. Color alerts for warranties expiring within 30 days.</p>
+    <p><strong>Can I use this for a rental property?</strong><br>Yes. Pair it with our <a href="rental-property-tracker.html">Rental Property Investment Tracker</a> for complete financial and maintenance coverage.</p>
+  </div>
+
+  <div class="guarantee-box">
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Not satisfied? Get a full refund within 30 days — no questions asked.</p>
+  </div>
+
+  <div class="cta-bottom">
+    <h2>Protect Your Biggest Investment</h2>
+    <p>Get the Home Maintenance Tracker now — or save with the <a href="bundle.html">Digital Toolkit Bundle</a>.</p>
+    <div class="buy-buttons">
+      <a href="https://elbachasoul.gumroad.com/l/home-maintenance-tracker" class="btn btn-primary" target="_blank" rel="noopener">Buy on Gumroad — $17.99</a>
+      <a href="https://elbachasoul.gumroad.com/l/home-maintenance-tracker" class="btn btn-secondary" target="_blank" rel="noopener">Buy on Etsy</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 SmartDigitalHQ. Ready-to-use digital tools for small businesses.</p>
+    <p style="margin-top:8px">
+      <a href="/">Home</a> &middot;
+      <a href="ai-marketing-prompts.html">AI Prompts</a> &middot;
+      <a href="finance-tracker.html">Finance Tracker</a> &middot;
+      <a href="social-media-planner.html">Social Media</a> &middot;
+      <a href="client-crm.html">Client CRM</a> &middot;
+      <a href="etsy-seller-dashboard.html">Etsy Dashboard</a> &middot;
+      <a href="debt-payoff-calculator.html">Debt Calculator</a> &middot;
+      <a href="freelance-tax-dashboard.html">Freelance Tax</a> &middot;
+      <a href="rental-property-tracker.html">Property Tracker</a> &middot;
+      <a href="inventory-tracker.html">Inventory</a> &middot;
+      <a href="employee-payroll.html">Payroll</a> &middot;
+      <a href="adhd-productivity-system.html">ADHD Planner</a> &middot;
+      <a href="pet-care-tracker.html">Pet Care</a> &middot;
+      <a href="wedding-budget-tracker.html">Wedding</a> &middot;
+      <a href="home-maintenance-tracker.html">Home Care</a> &middot;
+      <a href="meal-planner.html">Meal Planner</a> &middot;
+      <a href="bundle.html">Bundle</a> &middot;
+      <a href="about.html">About</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
